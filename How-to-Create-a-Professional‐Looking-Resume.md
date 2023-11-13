@@ -1,5 +1,5 @@
 To create a professional resume, follow these steps:
-1.	Download a professional [resume template.](https://www.joresume.com/resume-templates/).
+1.	Download a professional [resume template.](https://www.joresume.com/resume-templates/)
 2.	Gather your information.
 3.	Write your resume summary or objective statement.
 4.	List your work experience in reverse chronological order, with your most recent job listed first.
